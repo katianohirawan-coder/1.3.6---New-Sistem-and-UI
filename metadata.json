@@ -1,0 +1,8 @@
+{
+  "name": "New Star 1.2",
+  "description": "Kalkulator Gear, Stat & Combat Power MementoMori yang presisi, lengkap, dan mudah digunakan berbasis data Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
